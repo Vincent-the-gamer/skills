@@ -44,6 +44,8 @@ More skills are coming soon.
 - [taste-skill](https://github.com/Leonxlnx/taste-skill) - Web UI design.
 - [shuorenhua](https://github.com/MrGeDiao/shuorenhua) - Make AI-generated articles clearer.
 - [remotion](https://github.com/remotion-dev/remotion) - CLI + Skill, make videos programmatically with React(No video models required).
+- [qwen-image-2-1-prompter](https://github.com/iamyoki/qwen-image-2.1-skill/tree/main/skills/qwen-image-2-1-prompter) - Assist you to write Qwen-Image-2.1 prompt.
+- [h3-prompt-writing](https://github.com/MiniMax-AI/MiniMax-H3/tree/main/skills/h3-prompt-writing) - Assist you to write Minimax H3 prompt.
 
 ## Harness
 
