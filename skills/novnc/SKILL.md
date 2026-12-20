@@ -64,7 +64,7 @@ git clone --depth 1 https://github.com/novnc/noVNC.git websockify-js/websockify/
 
 # GBK clipboard fork — instead of the official clone
 # when the user answered yes
-git clone --depth 1 https://github.com/Vincent-the-gamer/noVNC-GBK-Clipboard.git websockify-js/websockify/noVNC
+git clone --depth 1 https://github.com/vince-whale/noVNC.git websockify-js/websockify/noVNC
 ```
 
 Replacing an existing official copy needs the user's confirmation first.
